@@ -1,1 +1,1 @@
-Welcome to the phoebus wiki!
+欢迎使用Phoebus！
